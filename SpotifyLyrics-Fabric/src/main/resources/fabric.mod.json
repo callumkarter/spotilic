@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "spotifylyrics",
+  "version": "${version}",
+  "name": "SpotifyLyrics",
+  "description": "A client-side text overlay for Minecraft. Text is supplied by the player; it is not synchronised to Spotify audio.",
+  "authors": ["YourName"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.spotifylyrics.SpotifyLyricsClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
